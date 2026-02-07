@@ -1,0 +1,31 @@
+# Python cache and build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Test files and folders
+/tests/
+
+# IDE/editor files
+.vscode/
+*.swp
+*.sublime*
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build and distribution files
+build/
+dist/
+*.egg-info/
+setup.py
+
+# PyPI config
+.pypirc
+
+# Do NOT ignore the formatter package and README
+!formatter/
+!README.md
