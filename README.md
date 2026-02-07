@@ -1,10 +1,16 @@
-# Formatting Library
+# Formatting Library for Python
 
-A Python library for formatting numbers, strings, time, and bytes. Includes utility functions for common formatting tasks.
+[![PyPI version](https://img.shields.io/pypi/v/format-utils.svg)](https://pypi.org/project/format-utils/)
+
+A lightweight Python package for formatting numbers, strings, time, and bytes. Includes utilities for thousands separators, string truncation, slug creation, human-readable durations, timestamps, and byte size formatting. Easy to use, well-tested, and installable via pip.
 
 ## Installation
 
-Simply copy the `formatter` folder into your project. No external dependencies required.
+Install from PyPI:
+
+```
+pip install format-utils
+```
 
 ## Usage
 
@@ -44,13 +50,9 @@ from formatter import format_number, truncate, slugify, format_seconds, format_t
   - Converts a byte count into a human-readable string.
   - Example: `format_bytes(1536000)` → `'1.46 MB'`
 
-## Testing
+## Contributing
 
-Run the test suite with:
-
-```
-python -m tests.test_formatting_lib
-```
+Contributions are welcome! Please open issues or pull requests on GitHub.
 
 ## License
 
